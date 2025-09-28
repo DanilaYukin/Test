@@ -9,5 +9,6 @@ GROUP BY clients.name;
 SELECT categories.name, COUNT(child.id)
 FROM categories
 JOIN categories child ON child.parent_id = categories.id
+
 GROUP BY categories.name
 ORDER BY categories.name;

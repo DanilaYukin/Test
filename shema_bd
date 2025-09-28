@@ -4,7 +4,6 @@ CREATE TABLE categories (
     parent_id INT REFERENCES categories(id) ON DELETE SET NULL
 );
 
-
 CREATE TABLE products
 (
     id SERIAL PRIMARY KEY,
