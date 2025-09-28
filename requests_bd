@@ -1,0 +1,13 @@
+SELECT clients.name, SUM(products.price * order_products.quantity)
+FROM clients
+JOIN orders ON clients.id = orders.client_id
+JOIN order_products ON orders.id = order_products.order_id
+JOIN products ON products.id = order_products.product_id
+GROUP BY clients.name;
+
+
+SELECT categories.name, COUNT(child.id)
+FROM categories
+JOIN categories child ON child.parent_id = categories.id
+GROUP BY categories.name
+ORDER BY categories.name;
